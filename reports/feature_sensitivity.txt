@@ -1,0 +1,10 @@
+Feature Sensitivity Scores (Sf)
+===============================
+longitude: 31.0263 (Fragile (Amplifying))
+latitude: 16.8541 (Fragile (Amplifying))
+housing_median_age: 0.2510 (Robust (Dampening))
+total_rooms: 0.1228 (Robust (Dampening))
+total_bedrooms: 0.1424 (Robust (Dampening))
+population: 0.1594 (Robust (Dampening))
+households: 0.1121 (Robust (Dampening))
+median_income: 0.9405 (Robust (Dampening))
