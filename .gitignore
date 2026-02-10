@@ -25,7 +25,7 @@ data/perturbations/*
 !data/perturbations/.gitkeep
 
 # Models
-models/
+models/*.pkl
 !models/.gitkeep
 
 # IDEs
